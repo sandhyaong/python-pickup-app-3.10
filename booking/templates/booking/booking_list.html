@@ -1,0 +1,24 @@
+{% extends "booking/base.html" %}
+
+{% block content %}
+<h2>All Bookings</h2>
+
+<a class="add-btn" href="{% url 'booking_create' %}" class="add-booking">➕ Add Booking</a>
+{% for booking in bookings %}
+    <div class="booking-card">
+
+        <h3>{{ booking.name }}</h3>
+        <p><strong>Route:</strong> {{ booking.pickup_location }} → {{ booking.dropoff_location }}</p>
+        <p><strong>Pickup Time:</strong> {{ booking.pickup_time }}</p>
+        <p class="price">₹ {{ booking.cost }}</p>
+        <div style="margin-top: 10px;">
+    <a href="{% url 'booking_update' booking.id %}">Edit</a> |
+    <a href="{% url 'booking_delete' booking.id %}">Delete</a>
+</div>
+
+    </div>
+{% empty %}
+    <p>No bookings available.</p>
+{% endfor %}
+
+{% endblock %}

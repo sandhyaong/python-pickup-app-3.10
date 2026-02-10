@@ -1,0 +1,13 @@
+{% extends "booking/base.html" %}
+
+{% block content %}
+<h2>Delete Booking</h2>
+
+<p>Are you sure you want to delete <strong>{{ booking.name }}</strong>?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes, Delete</button>
+    <a href="/">Cancel</a>
+</form>
+{% endblock %}

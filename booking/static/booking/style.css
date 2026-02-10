@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f6fb;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(90deg, #4b6cb7, #182848);
+    color: white;
+    padding: 20px 40px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* Main container */
+.container {
+    width: 85%;
+    margin: 30px auto;
+}
+
+/* Booking cards */
+.booking-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.booking-card:hover {
+    transform: translateY(-4px);
+}
+
+.booking-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.booking-card p {
+    margin: 6px 0;
+    color: #555;
+}
+
+.booking-card .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #27ae60;
+}
+/* Login */
+.login-wrapper {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 360px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-card label {
+  font-weight: 600;
+  margin-top: 10px;
+  display: block;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background: #355C9D;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+nav {
+    background: #2c3e50;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Header */
+.header {
+    background: linear-gradient(90deg, #4b6cb7, #182848);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.welcome {
+    font-size: 16px;
+}
+
+.logout-btn {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: white;
+    color: #182848;
+}
+/* AddBooking */
+.add-booking {
+    display: inline-block;
+    margin: 15px 0 25px 0; /* 👈 bottom space */
+    font-weight: bold;
+    color: #6f42c1;
+    text-decoration: none;
+}
+
+.booking-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
