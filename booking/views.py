@@ -15,7 +15,8 @@ from .forms import BookingForm
 
 @login_required
 def booking_list(request):
-    bookings = Booking.objects.all()
+    # bookings = Booking.objects.all()
+    bookings = Booking.objects.filter(user=request.user)
     return render(request, "booking/booking_list.html", {
         "bookings": bookings
     })
@@ -36,7 +37,7 @@ def booking_create(request):
 
 @login_required
 def booking_update(request, pk):
-    booking = get_object_or_404(Booking, pk=pk)
+    booking = get_object_or_404(Booking, pk=pk, user=request.user)
     form = BookingForm(request.POST or None, instance=booking)
     if request.method == "POST" and form.is_valid():
         form.save()
@@ -46,7 +47,7 @@ def booking_update(request, pk):
 
 @login_required
 def booking_delete(request, pk):
-    booking = get_object_or_404(Booking, pk=pk)
+    booking = get_object_or_404(Booking, pk=pk, user=request.user)
     if request.method == "POST":
         booking.delete()
         return redirect("booking_list")
